@@ -131,15 +131,15 @@ function buildScatterChart(annualRows) {
         },
         y2: {
           position: "right",
-          min: tempMin - tempPad,
-          max: tempMax + tempPad,
+          min: Math.floor((tempMin - tempPad) * 5) / 5,
+          max: Math.ceil((tempMax + tempPad) * 5) / 5,
           title: {
             display: true,
             text: "Avg temp anomaly (°C)",
             color: "#EF4444",
             font: { size: 11, weight: "bold" },
           },
-          ticks: { color: "#EF4444", font: { size: 11 }, callback: (v) => v + "°C" },
+          ticks: { color: "#EF4444", font: { size: 11 }, callback: (v) => v.toFixed(1) + "°C" },
           grid:  { drawOnChartArea: false },
         },
       },

@@ -57,7 +57,7 @@ function buildHeatmap(typeYearRows) {
       .attr("font-size", 10)
       .attr("font-weight", "700")
       .attr("fill", themeColor("muted"))
-      .text(b + "s");
+      .text(`${b}-${String(Math.min(b + 4, 2024)).slice(-2)}`);
   });
 
   // Rows

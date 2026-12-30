@@ -1,6 +1,8 @@
 # 🌍 Climate Change & Natural Disaster Intelligence Dashboard
 ### DSC327 – Data Visualization Techniques · Semester Project
 
+**[▶ Live demo](https://allyyahmad.github.io/climate-dashboard/)**
+
 ---
 
 ## Project Overview
@@ -148,17 +150,9 @@ The notebook covers:
 ---
 
 ## Deployment (GitHub Pages)
-```bash
-git init
-git add .
-git commit -m "Initial commit — DSC327 Climate Dashboard"
-git remote add origin https://github.com/YOUR_USERNAME/climate-disaster-dashboard.git
-git push -u origin main
-# Enable GitHub Pages → Settings → Pages → Branch: main
-```
-Live URL: `https://YOUR_USERNAME.github.io/climate-disaster-dashboard/`
+The dashboard is a static site served by GitHub Pages from the `main` branch root (no build step).
 
-Replace the placeholder above with the actual GitHub Pages URL after publishing the repository.
+Live URL: **https://allyyahmad.github.io/climate-dashboard/**
 
 ---
 

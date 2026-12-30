@@ -94,3 +94,7 @@ D3.js 7 (map, heatmaps, rankings, main trend) · Chart.js 4 (donut, dual-axis, s
 PapaParse · pandas / Matplotlib / seaborn for the data build and EDA.
 
 Originally built for the DSC327 *Data Visualization Techniques* course.
+
+## Licence
+
+Code: [MIT](LICENSE). The data belongs to its sources (EM-DAT/CRED via Our World in Data, NASA GISS, NOAA GML) and keeps their terms; see [data/SOURCES.md](data/SOURCES.md).
